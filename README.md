@@ -1,4 +1,4 @@
-# event-venue-data-analytics
+
 # Event & Venue Data Analytics
 
 **Independent Data Analytics Portfolio Project**
