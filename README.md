@@ -136,6 +136,11 @@ The dashboard contains six sections:
 The dashboard includes KPI cards, interactive charts, filters, and sortable tables.
 
 ### My Contribution & AI-Assisted Development
+## Project Documentation
+
+- [Project Methodology](docs/methodology.md) – analytical workflow, validation approach, and methodology principles.
+- [Data Quality Assessment](docs/data-quality-assessment.md) – detailed data quality dimensions, checks, results, and status definitions.
+- [Analytical Findings](docs/analytical-findings.md) – key findings, metrics, patterns, and areas identified for further investigation.
 
 My contribution focused on the analytical direction, investigation, and review of the project:
 
