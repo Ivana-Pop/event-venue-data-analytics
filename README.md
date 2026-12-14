@@ -1,5 +1,12 @@
 # Event & Venue Data Exploration, Quality Assessment & AI-Assisted Dashboard
 
+## Live Dashboard
+
+**[Open the Interactive Dashboard](https://ivana-pop.github.io/event-venue-data-analytics/)**
+
+Explore the project findings through six interactive sections covering event analysis, venue and location data, entity relationships, data quality assessment, and methodology.
+
+
 ### Independent Portfolio Project
 
 An independent portfolio project demonstrating how data research, structured validation, exploratory analysis, and analytical thinking can be applied to understand complex datasets, identify data quality issues, investigate relationships, and communicate findings through an interactive dashboard developed with Claude AI assistance.
